@@ -1,0 +1,41 @@
+﻿{
+  "best": "MultinomialNB(TFIDF)",
+  "results": [
+    {
+      "accuracy": 0.25,
+      "f1": 0.125,
+      "model": "LogisticRegression(TFIDF)",
+      "precision": 0.08333333333333333,
+      "recall": 0.25
+    },
+    {
+      "accuracy": 0.25,
+      "f1": 0.16666666666666666,
+      "model": "LinearSVC(TFIDF)",
+      "precision": 0.125,
+      "recall": 0.25
+    },
+    {
+      "accuracy": 0.5,
+      "f1": 0.41666666666666663,
+      "model": "MultinomialNB(TFIDF)",
+      "precision": 0.375,
+      "recall": 0.5
+    },
+    {
+      "accuracy": 0.5,
+      "f1": 0.3333333333333333,
+      "model": "XGBoost(TFIDF)",
+      "precision": 0.25,
+      "recall": 0.5
+    },
+    {
+      "accuracy": 0.5,
+      "f1": 0.3333333333333333,
+      "model": "LightGBM(TFIDF)",
+      "precision": 0.25,
+      "recall": 0.5
+    }
+  ]
+}
+

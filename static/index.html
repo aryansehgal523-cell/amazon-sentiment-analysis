@@ -1,0 +1,28 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Amazon Sentiment Analysis - AI Powered</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1> Amazon Sentiment Analysis</h1>
+      <div id="status" class="status">Loading AI models...</div>
+
+      <section class="input">
+        <textarea id="text-input" placeholder=" Type or paste your product review here... Try it now!"></textarea>
+        <button id="predict-btn"> Predict Sentiment</button>
+        <div id="prediction" class="prediction"></div>
+      </section>
+
+      <section class="metrics">
+        <h2> Model Performance</h2>
+        <div id="metrics-area"></div>
+      </section>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,70 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 430-583-492
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 430-583-492
+ * Detected change in 'C:\\Users\\aryan\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\numpy\\_typing\\_scalars.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 430-583-492
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 430-583-492
+ * Detected change in 'C:\\Users\\aryan\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\lightgbm\\libpath.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\numpy\\_typing\\_dtype_like.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 430-583-492
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+Exception in thread Thread-2 (serve_forever):
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 1045, in _bootstrap_inner
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 430-583-492
+ * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\\Lib\\xml\\etree\\__init__.py', reloading
+ * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\\Lib\\xml\\etree\\ElementTree.py', reloading
+ * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\\Lib\\xml\\etree\\ElementPath.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 430-583-492
+ * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\\Lib\\sqlite3\\__init__.py', reloading
+ * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\\Lib\\sqlite3\\dbapi2.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 430-583-492
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\train.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 430-583-492
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\app.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\app.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\amazon_sentiment_project\\app.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 430-583-492
+ * Detected change in 'C:\\Users\\aryan\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\pandas\\io\\parsers\\readers.py', reloading
+ * Detected change in 'C:\\Users\\aryan\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\pandas\\io\\common.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 430-583-492
+ * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\cp437.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 430-583-492

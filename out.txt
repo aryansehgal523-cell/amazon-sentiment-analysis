@@ -1,0 +1,14 @@
+Starting Flask app. If models are not trained, run python train.py first.
+ * Serving Flask app 'app'
+ * Debug mode: on
+Starting Flask app. If models are not trained, run python train.py first.
+Starting Flask app. If models are not trained, run python train.py first.
+Starting Flask app. If models are not trained, run python train.py first.
+Starting Flask app. If models are not trained, run python train.py first.
+Starting Flask app. If models are not trained, run python train.py first.
+Starting Flask app. If models are not trained, run python train.py first.
+Starting Flask app. If models are not trained, run python train.py first.
+Starting Flask app. If models are not trained, run python train.py first.
+Starting Flask app. If models are not trained, run python train.py first.
+Starting Flask app. If models are not trained, run python train.py first.
+Starting Flask app. If models are not trained, run python train.py first.
